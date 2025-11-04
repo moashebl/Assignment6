@@ -313,17 +313,15 @@
         // ============================================
         // IMPORTANT: UPDATE THESE VALUES AFTER DEPLOYMENT
         // ============================================
-        const CONTRACT_ADDRESS = "0xE8567626c610F8AA844db5E4bCaf22E9873899B0"; // Replace with your deployed contract address
+        const CONTRACT_ADDRESS = "0x8519efcED15A38E12DfD88065F8de51CAFF20867"; // Replace with your deployed contract address
         
         // Replace with your contract ABI (get from Remix after compilation)
         const CONTRACT_ABI = [
-            // PASTE YOUR ABI HERE AFTER COMPILING IN REMIX
-            // Example structure (this is a placeholder - replace with actual ABI):
+            {"inputs":[{"internalType":"string","name":"_content","type":"string"}],"name":"addTask","outputs":[],"stateMutability":"nonpayable","type":"function"},
+            {"inputs":[{"internalType":"uint256","name":"_id","type":"uint256"}],"name":"completeTask","outputs":[],"stateMutability":"nonpayable","type":"function"},
             {"inputs":[],"stateMutability":"nonpayable","type":"constructor"},
             {"anonymous":false,"inputs":[{"indexed":false,"internalType":"uint256","name":"id","type":"uint256"},{"indexed":false,"internalType":"string","name":"content","type":"string"},{"indexed":false,"internalType":"uint256","name":"timestamp","type":"uint256"}],"name":"TaskAdded","type":"event"},
             {"anonymous":false,"inputs":[{"indexed":false,"internalType":"uint256","name":"id","type":"uint256"},{"indexed":false,"internalType":"uint256","name":"timestamp","type":"uint256"}],"name":"TaskCompleted","type":"event"},
-            {"inputs":[{"internalType":"string","name":"_content","type":"string"}],"name":"addTask","outputs":[],"stateMutability":"nonpayable","type":"function"},
-            {"inputs":[{"internalType":"uint256","name":"_id","type":"uint256"}],"name":"completeTask","outputs":[],"stateMutability":"nonpayable","type":"function"},
             {"inputs":[],"name":"getCompletedCount","outputs":[{"internalType":"uint256","name":"","type":"uint256"}],"stateMutability":"view","type":"function"},
             {"inputs":[],"name":"getPendingCount","outputs":[{"internalType":"uint256","name":"","type":"uint256"}],"stateMutability":"view","type":"function"},
             {"inputs":[{"internalType":"uint256","name":"_id","type":"uint256"}],"name":"getTask","outputs":[{"components":[{"internalType":"uint256","name":"id","type":"uint256"},{"internalType":"string","name":"content","type":"string"},{"internalType":"bool","name":"completed","type":"bool"},{"internalType":"uint256","name":"timestamp","type":"uint256"}],"internalType":"struct TodoList.Task","name":"","type":"tuple"}],"stateMutability":"view","type":"function"},
